@@ -4,6 +4,8 @@
 
 <h1>Aurelius</h1>
 
+<a href="./README.md"><b>English</b></a> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+
 <b>An AI wealth manager that emails you a tailored daily, weekly, and monthly briefing —<br/>
 built on a senior practitioner's playbook to help you grow your money and never get blindsided.</b>
 
