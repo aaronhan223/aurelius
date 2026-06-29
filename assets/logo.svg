@@ -1,0 +1,44 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aurelius logo">
+  <defs>
+    <linearGradient id="gold" x1="40" y1="28" x2="220" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6e0a0"/>
+      <stop offset="0.45" stop-color="#e3b84e"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+    <radialGradient id="face" cx="0.4" cy="0.35" r="0.85">
+      <stop offset="0" stop-color="#16314f"/>
+      <stop offset="1" stop-color="#0a1626"/>
+    </radialGradient>
+    <linearGradient id="line" x1="72" y1="180" x2="188" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6e7b8"/>
+      <stop offset="1" stop-color="#ffd76a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- coin body -->
+  <circle cx="128" cy="128" r="120" fill="url(#gold)"/>
+  <circle cx="128" cy="128" r="120" fill="none" stroke="#8a6508" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- reeded inner rim -->
+  <circle cx="128" cy="128" r="108" fill="none" stroke="#fff3cf" stroke-opacity="0.55" stroke-width="2"/>
+  <!-- coin face -->
+  <circle cx="128" cy="128" r="100" fill="url(#face)"/>
+
+  <!-- candlesticks (rising) -->
+  <g stroke-linecap="round">
+    <line x1="86"  y1="120" x2="86"  y2="176" stroke="#e3b84e" stroke-width="3"/>
+    <rect x="80"  y="138" width="12" height="30" rx="2" fill="#e3b84e"/>
+    <line x1="112" y1="104" x2="112" y2="170" stroke="#e9c46a" stroke-width="3"/>
+    <rect x="106" y="120" width="12" height="34" rx="2" fill="#e9c46a"/>
+    <line x1="138" y1="92"  x2="138" y2="158" stroke="#f1d27f" stroke-width="3"/>
+    <rect x="132" y="108" width="12" height="34" rx="2" fill="#f1d27f"/>
+    <line x1="164" y1="76"  x2="164" y2="146" stroke="#f6e7b8" stroke-width="3"/>
+    <rect x="158" y="92"  width="12" height="34" rx="2" fill="#f6e7b8"/>
+  </g>
+
+  <!-- upward trend line + arrowhead -->
+  <polyline points="74,178 104,150 130,158 182,96" fill="none" stroke="url(#line)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M168 92 L186 90 L184 108 Z" fill="#ffd76a"/>
+
+  <!-- sparkle -->
+  <path d="M92 74 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" fill="#fff3cf" fill-opacity="0.9"/>
+</svg>

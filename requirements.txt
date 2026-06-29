@@ -1,0 +1,8 @@
+anthropic>=0.105.0
+openai>=1.40.0   # optional: only needed when ANALYST_MODEL is a DeepSeek model
+yfinance>=0.2.40
+feedparser>=6.0.0
+pandas>=2.0.0
+requests>=2.31.0
+python-dotenv>=0.21.0
+lxml>=5.0.0
